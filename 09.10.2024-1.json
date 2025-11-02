@@ -1,0 +1,25 @@
+{
+    "name": "James Williams",
+    "age": 94,
+    "address": {
+        "street": "David Rue",
+        "city": "Maryhaven",
+        "state": "Idaho",
+        "zip": "47828"
+    },
+    "contact": {
+        "phone": "267.302.1973x5664",
+        "servicePhone": "800000651"
+    },
+    "birthday": "1931-19-03",
+    "ip": "198.47.130.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish especially ready whom spend. Down writer front this turn hear speech.",
+        "bio": "Use consumer back big son stop once. Rock American follow message writer yes believe.\nLine none street accept quite give decade late. Major town between card cover."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
