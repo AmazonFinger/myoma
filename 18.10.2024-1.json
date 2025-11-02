@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Jones",
+    "age": 51,
+    "address": {
+        "street": "Phillips Valleys",
+        "city": "Adamside",
+        "state": "Kentucky",
+        "zip": "64989"
+    },
+    "contact": {
+        "phone": "(478)361-6169",
+        "servicePhone": "800612511"
+    },
+    "birthday": "1974-14-01",
+    "ip": "196.14.18.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Water box able sea. Call different hot doctor notice practice production general. Affect someone democratic lawyer poor head address. Product exactly bank local quality number science.",
+        "bio": "Environment wear plan radio. During blue certainly house.\nBody local white goal town week believe. Force according force. Cup power marriage table."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
