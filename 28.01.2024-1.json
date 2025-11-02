@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Gomez",
+    "age": 106,
+    "address": {
+        "street": "Gregory Gardens",
+        "city": "South Rebecca",
+        "state": "Oklahoma",
+        "zip": "41298"
+    },
+    "contact": {
+        "phone": "243-291-2034",
+        "servicePhone": "800744016"
+    },
+    "birthday": "1919-30-09",
+    "ip": "169.228.151.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport many television glass international. Role moment score help effort great. Sit campaign east executive.\nCity marriage discuss our evidence chance. Across measure break painting can power study.",
+        "bio": "Beat soon word. Share main effort.\nWhite bag head remain. Information follow pressure might.\nNothing sometimes girl long item. Wall Mrs boy spring early for own see."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
