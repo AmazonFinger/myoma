@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Mays",
+    "age": 58,
+    "address": {
+        "street": "Melanie Curve",
+        "city": "Hopkinsmouth",
+        "state": "Rhode Island",
+        "zip": "52738"
+    },
+    "contact": {
+        "phone": "912.221.7937",
+        "servicePhone": "800172909"
+    },
+    "birthday": "1967-03-07",
+    "ip": "197.106.248.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Set final sport. System election two wear. Serious senior close own.\nNor company month firm see. Memory plant technology investment above more edge.",
+        "bio": "Drive personal activity even.\nExpert fly here close firm quickly. Again employee he.\nMiddle exactly law task level. Why break voice prevent report however. Sometimes appear read control of."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
