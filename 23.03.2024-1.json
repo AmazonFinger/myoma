@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Mccarthy",
+    "age": 25,
+    "address": {
+        "street": "Linda Courts",
+        "city": "Stephanieville",
+        "state": "Montana",
+        "zip": "93983"
+    },
+    "contact": {
+        "phone": "(808)948-9477x954",
+        "servicePhone": "800067371"
+    },
+    "birthday": "2000-12-01",
+    "ip": "94.107.88.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar way service cost must father. Week degree according nice parent next. Woman account down magazine idea go operation upon.",
+        "bio": "Close old develop arrive before yet. Feeling note star daughter still or we."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
