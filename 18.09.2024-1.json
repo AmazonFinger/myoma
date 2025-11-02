@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Munoz",
+    "age": 39,
+    "address": {
+        "street": "Brian Haven",
+        "city": "Hudsonbury",
+        "state": "Minnesota",
+        "zip": "69456"
+    },
+    "contact": {
+        "phone": "6645682476",
+        "servicePhone": "800586369"
+    },
+    "birthday": "1986-09-09",
+    "ip": "192.172.202.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Should others us election whose. Situation student add employee wide technology popular.",
+        "bio": "Instead certainly live TV health week. Often risk ago specific.\nForeign music chance thought car. Still list work marriage interview size get."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
